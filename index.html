@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header principal -->
+    <header>
+        <div class="container">
+            <h1>Mi Primer Sitio Web</h1>
+            <p>Bienvenido a mi espacio personal en internet</p>
+        </div>
+    </header>
+
+    <!-- Sección de información personal -->
+    <section id="sobre-mi" class="container">
+        <h2>Sobre Mí</h2>
+        <div class="perfil">
+            <img src="imagen.jpg" 
+                 alt="Mi foto de perfil" class="foto-perfil">
+            <div class="info-personal">
+                <h3>¡Hola! Soy Alicia</h3>
+                <p>Soy una desarrolladora web apasionada por la tecnología y el diseño. Me encanta crear soluciones digitales que impacten positivamente en la vida de las personas.</p>
+                <p>Actualmente estoy aprendiendo HTML, CSS y JavaScript, y este sitio web es mi primer proyecto práctico donde aplico todos mis conocimientos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de hobbies -->
+    <section id="hobbies" class="container">
+        <h2>Mis Hobbies</h2>
+        <ul class="lista-hobbies">
+            <li>📚 Leer libros de ciencia ficción</li>
+            <li>🎨 Dibujar y pintar</li>
+            <li>💻 Programar proyectos personales</li>
+            <li>🎵 Tocar guitarra</li>
+            <li>🚴‍♀️ Ciclismo los fines de semana</li>
+            <li>🍳 Cocinar recetas nuevas</li>
+        </ul>
+    </section>
+
+    <!-- Sección de tareas priorizadas -->
+    <section id="tareas" class="container">
+        <h2>Tareas Priorizadas</h2>
+        <ol class="lista-tareas">
+            <li>Completar el curso de desarrollo web</li>
+            <li>Practicar JavaScript todos los días</li>
+            <li>Crear mi portafolio personal</li>
+            <li>Aprender React.js</li>
+            <li>Contribuir a proyectos open source</li>
+        </ol>
+    </section>
+
+    <!-- Horario semanal -->
+    <section id="horario" class="container">
+        <h2>Mi Horario Semanal</h2>
+        <table class="tabla-horario">
+            <thead>
+                <tr>
+                    <th>Hora</th>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>8:00 - 10:00</td>
+                    <td>Clases online</td>
+                    <td>Estudio personal</td>
+                    <td>Clases online</td>
+                    <td>Estudio personal</td>
+                    <td>Revisión semanal</td>
+                </tr>
+                <tr>
+                    <td>10:00 - 12:00</td>
+                    <td>Práctica código</td>
+                    <td>Proyectos personales</td>
+                    <td>Práctica código</td>
+                    <td>Proyectos personales</td>
+                    <td>Proyectos personales</td>
+                </tr>
+                <tr>
+                    <td>12:00 - 14:00</td>
+                    <td>Almuerzo</td>
+                    <td>Almuerzo</td>
+                    <td>Almuerzo</td>
+                    <td>Almuerzo</td>
+                    <td>Almuerzo</td>
+                </tr>
+                <tr>
+                    <td>14:00 - 16:00</td>
+                    <td>Ejercicios</td>
+                    <td>Lectura técnica</td>
+                    <td>Ejercicios</td>
+                    <td>Lectura técnica</td>
+                    <td>Tiempo libre</td>
+                </tr>
+                <tr>
+                    <td>16:00 - 18:00</td>
+                    <td>Talleres online</td>
+                    <td>Práctica CSS</td>
+                    <td>Talleres online</td>
+                    <td>Práctica JavaScript</td>
+                    <td>Planificación</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Formulario de contacto -->
+    <section id="contacto" class="container">
+        <h2>Contáctame</h2>
+        <form id="formulario-contacto" class="formulario">
+            <div class="form-group">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <span class="error-message" id="error-nombre"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="error-email"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="motivo">Motivo de contacto:</label>
+                <select id="motivo" name="motivo" required>
+                    <option value="">Selecciona un motivo</option>
+                    <option value="trabajo">Oferta de trabajo</option>
+                    <option value="proyecto">Colaboración en proyecto</option>
+                    <option value="consulta">Consulta técnica</option>
+                    <option value="otro">Otro</option>
+                </select>
+                <span class="error-message" id="error-motivo"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                <span class="error-message" id="error-mensaje"></span>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <!-- Redes sociales -->
+    <section id="redes" class="container">
+        <h2>Sígueme en mis redes</h2>
+        <div class="redes-sociales">
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="red-social">
+                <span>💼 LinkedIn</span>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="red-social">
+                <span>🐦 Twitter</span>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="red-social">
+                <span>📸 Instagram</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mi Primer Sitio Web. Desarrollado con 💻 por Alicia.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
